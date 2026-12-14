@@ -2,30 +2,30 @@
 [
   {
          "text": "Хорошие условия",
-        "image_url": "https://raw.githubusercontent.com/vrsstudio/img/main/tbank.png",
+        "image_url": "https://raw.githubusercontent.com/vrsstudio/img/main/renessans.png",
         "rating": 5,
         "sum_one": "до 4 500 000 руб.",
         "days_info": "",
         "percent": "0%",
-        "url": "https://www.tbank.ru/loans/cash-loan/"
+        "url": "https://anketa.rencredit.ru/app/credit/site/?utm_referrer=https%3a%2f%2frencredit.ru%2f#anketa"
     } ,
  {
          "text": "Быстрое оформление",
-        "image_url": "https://raw.githubusercontent.com/vrsstudio/img/main/AlfBank.png",
+        "image_url": "https://raw.githubusercontent.com/vrsstudio/img/main/otp-bank327.png",
         "rating": 5,
         "sum_one": "до 5 000 000 руб.",
         "days_info": "",
         "percent": "0%",
-        "url": "https://alfabank.ru/get-money/credit/credit-cash/short/#form"
+        "url": "https://www.otpbank.ru/retail/credits/cash/"
     } ,
  {
          "text": "решения за минуты!",
-        "image_url": "https://raw.githubusercontent.com/vrsstudio/img/main/genbankruu.png",
+        "image_url": "https://raw.githubusercontent.com/vrsstudio/img/main/raifazen.png",
         "rating": 5,
         "sum_one": "до 5 000 000 руб.",
         "days_info": "",
         "percent": "0%",
-        "url": "https://raw.githubusercontent.com/vrsstudio/img/main/genbankruu.png"
+        "url": "https://www.raiffeisen.ru/retail/cards/debit/mir/"
     }   
     
     
